@@ -2,3 +2,7 @@
 !.gitignore
 !01_highway-network/
 !01_highway-network/highway_cifar10.ipynb
+!02_resnet/
+!02_resnet/resnet_cifar10.ipynb
+!03_gpt2/
+!03_gpt2/gpt2_shakespeare.ipynb
